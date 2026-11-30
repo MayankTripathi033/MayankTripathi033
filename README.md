@@ -19,9 +19,9 @@ Full Stack Developer based in New Delhi with 2+ years of production experience a
 | Project | What it is |
 | --- | --- |
 | [vulnerability_management_dashboard](https://github.com/MayankTripathi033/vulnerability_management_dashboard) | Next.js Nmap scanner with Auth0 SSO and live results over Server-Sent Events |
-| [Resume-Parser](https://github.com/MayankTripathi033/Resume-Parser) | ML/LLM resume parsing pipeline with schema validation and batch processing |
-| [Ai-agents](https://github.com/MayankTripathi033/Ai-agents) | AI agents that answer questions about my resume and portfolio |
-| [NEXTjs-CI-CD](https://github.com/MayankTripathi033/NEXTjs-CI-CD) | Next.js app with an automated CI/CD pipeline |
+| [Resume-Parser](https://github.com/MayankTripathi033/Resume-Parser) | Streamlit resume parser combining GPT-4o, ML and pattern-based extractors, with schema validation and batch export |
+| [Ai-agents](https://github.com/MayankTripathi033/Ai-agents) | Flask multi-agent API that routes portfolio chat to career, project, client and research agents |
+| [Vercel-Auto-Deploy](https://github.com/MayankTripathi033/Vercel-Auto-Deploy) | Express + Cloudflare Workers tool to deploy any GitHub branch to a Vercel project from a web UI |
 
 ### Get in touch
 
