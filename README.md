@@ -5,7 +5,7 @@ Full Stack Developer based in New Delhi with 2+ years of production experience a
 - 🛡️ Building **[CyberSpec](https://cyberspec.pro)**: continuous automated vulnerability scanning for domains, IPs and networks, with findings mapped to SOC 2, ISO 27001 and PCI DSS
 - 💼 Full Stack Developer at **AdsRole**, where I built a multi-tenant AI chatbot platform for clients
 - 🤖 Previously at **Midas Consulting**, where I built an ML resume parser trained on ~200,000 resumes for job-description matching
-- 🌱 Contributing to open source, currently on [Uptime Kuma](https://github.com/louislam/uptime-kuma)
+- 🌱 Contributing to open source, currently on [OneBusAway Wayfinder](https://github.com/OneBusAway/wayfinder) and [Rocket.Chat](https://github.com/RocketChat)
 
 ### Tech stack
 
@@ -13,6 +13,13 @@ Full Stack Developer based in New Delhi with 2+ years of production experience a
 - **Backend:** Node.js · Express.js · NestJS · MongoDB
 - **Cloud & DevOps:** AWS ECS · Docker · GitLab CI/CD · Vercel
 - **Also:** Python · Rust · LLMs / RAG
+
+### Open source
+
+| Project | Merged contribution |
+| --- | --- |
+| [OneBusAway Wayfinder](https://github.com/OneBusAway/wayfinder) | [#855](https://github.com/OneBusAway/wayfinder/pull/855): route search ignores whitespace around the query |
+| [Uptime Kuma](https://github.com/louislam/uptime-kuma) | [#8304](https://github.com/louislam/uptime-kuma/pull/8304): MariaDB SSL options for the Better Auth pool |
 
 ### Featured work
 
