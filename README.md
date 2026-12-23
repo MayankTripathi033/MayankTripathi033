@@ -7,6 +7,10 @@ Full Stack Developer based in New Delhi with 2+ years of production experience a
 - 🤖 Previously at **Midas Consulting**, where I built an ML resume parser trained on ~200,000 resumes for job-description matching
 - 🌱 Contributing to open source, currently on [OneBusAway Wayfinder](https://github.com/OneBusAway/wayfinder) and [Rocket.Chat](https://github.com/RocketChat)
 
+### 📊 GitHub Stats
+
+![GitHub contribution streak](https://streak-stats.demolab.com/?user=MayankTripathi033&theme=dark&hide_border=true)
+
 ### Tech stack
 
 - **Frontend:** Next.js · React · TypeScript · Tailwind CSS
